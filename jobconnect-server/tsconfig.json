@@ -1,0 +1,52 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "module": "nodenext",
+    "target": "esnext",
+    "strict": true,
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": true, // Keep this false to use .js in imports
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "lib": ["esnext"],
+    "types": ["node"],
+    "baseUrl": "./",
+    "paths": {
+      "#/*": ["./src/*"],
+      "#config/*": ["./src/config/*"],
+      "#job/": ["./src/features/job/*"],
+      "#package/": ["./src/features/package/*"],
+      "#user/":["./src/features/user/*"] ,
+      "#company/":["./src/features/company/*"],
+      "#apply/": ["./src/features/apply/*"],
+      "#order/":["./src/features/order/*"],
+    }
+
+
+    // Stricter Typechecking Options
+//    "noUncheckedIndexedAccess": true,
+//    "exactOptionalPropertyTypes": true,
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+//    "strict": true,
+//    "verbatimModuleSyntax": true,
+//    "isolatedModules": true,
+//    "noUncheckedSideEffectImports": true,
+//    "forceConsistentCasingInFileNames": false,
+//    "moduleDetection": "force",
+//    "skipLibCheck": true,
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

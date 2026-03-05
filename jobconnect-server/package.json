@@ -1,0 +1,55 @@
+{
+  "name": "jobconnect-server",
+  "version": "1.0.0",
+  "description": "an express backend for listing and finding job",
+  "license": "ISC",
+  "author": "Jamiu Mufutau",
+  "type": "module",
+  "main": "index.ts",
+  "imports": {
+    "#/*": "./src/*",
+    "#config/*": "./src/config/*",
+    "#job/": "./src/features/job/*",
+    "#package/": "./src/features/package/*",
+    "#user/": "./src/features/user/*",
+    "#company/": "./src/features/company/*",
+    "#apply/": "./src/features/apply/*",
+    "#order/": "./src/features/order/*"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/hpp": "^0.2.7",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^25.3.0",
+    "@types/nodemailer": "^7.0.11",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bullmq": "^5.70.1",
+    "cloudinary": "^2.9.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "hpp": "^0.2.3",
+    "jsonwebtoken": "^9.0.3",
+    "mailgen": "^2.0.32",
+    "mongoose": "^9.2.1",
+    "multer": "^2.0.2",
+    "nodemailer": "^8.0.1",
+    "redis": "^5.11.0",
+    "sharp": "^0.34.5",
+    "uuid": "^13.0.0",
+    "winston": "^3.19.0"
+  }
+}
